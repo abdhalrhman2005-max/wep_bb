@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+    <title>Hello, World!</title>
+    <link rel="styesheet" href="1.css">
+    <style>
+        /* 1. تنسيق خلفية الصفحة وجعل الفورم في المنتصف تماماً */
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #eef2f7;
+            /* لون رمادي فاتح مريح */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* 2. تنسيق صندوق النموذج (النموذج الأزرق) */
+        form {
+            background-color: #2c3e50;
+            /* لون كحلي احترافي */
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            /* ظل ليعطي شكل ثلاثي الأبعاد */
+            width: 400px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        /* 3. تنسيق العنوان الرئيسي */
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 24px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+
+        /* 4. تنسيق مجموعات الإدخال (كل Label مع Input) */
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        label {
+            font-weight: bold;
+            font-size: 14px;
+            color: #bdc3c7;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="file"] {
+            padding: 12px;
+            border-radius: 8px;
+            border: none;
+            outline: none;
+            background-color: #34495e;
+            color: white;
+            font-size: 16px;
+        }
+
+        input:focus {
+            border: 1px solid #3498db;
+            /* يظهر لون أزرق عند الضغط على الحقل */
+        }
+
+        /* 5. تنسيق خيارات الجنس والمهارات (التي تكون بجانب بعضها) */
+        .inline-group {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        /* 6. تنسيق الأزرار (إرسال وإعادة تعيين) */
+        .buttons-container {
+            display: flex;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        button {
+            flex: 1;
+            padding: 12px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        button[type="submit"] {
+            background-color: #27ae60;
+            /* أخضر للإرسال */
+            color: white;
+        }
+
+        button[type="submit"]:hover {
+            background-color: #2ecc71;
+        }
+
+        button[type="reset"] {
+            background-color: #e74c3c;
+            /* أحمر لإعادة التعيين */
+            color: white;
+        }
+
+        button[type="reset"]:hover {
+            background-color: #ff7675;
+        }
+    </style>
+</head>
+
+<body>
+    <form>
+        <h1>Job Application Form</h1>
+
+        <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" autofocus required placeholder="Enter your full name">
+        </div>
+
+        <div class="form-group">
+            <label>Email</label>
+            <input type="email" required placeholder="example@domain.com">
+        </div>
+
+        <div class="form-group">
+            <label>Gender:</label>
+            <div class="inline-group">
+                <input type="radio" name="gender"> Male
+                <input type="radio" name="gender"> Female
+            </div>
+        </div>
+        <input type="tel" pattern="\d{9}">
+        <div class="buttons-container">
+            <button type="submit">إرسال</button>
+            <button type="reset">إعادة تعيين</button>
+        </div>
+
+    </form>
+
+</body>
+
+</html>
